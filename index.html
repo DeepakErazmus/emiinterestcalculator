@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EMI Calculator - India</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Loan EMI Calculator</h1>
+    <p>with RBI Rates and Bank Suggestions</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <form id="emiForm">
+        <label>
+          Loan Type:
+          <select id="loanType">
+            <option value="home">Home Loan</option>
+            <option value="car">Car Loan</option>
+            <option value="personal">Personal Loan</option>
+          </select>
+        </label>
+
+        <label>
+          Bank:
+          <select id="bankSelect"></select>
+        </label>
+
+        <label>
+          Loan Amount (₹):
+          <input type="number" id="principal" required />
+        </label>
+
+        <label>
+          Tenure (Years):
+          <input type="number" id="tenure" required />
+        </label>
+
+        <label>
+          Interest Rate (%):
+          <input type="number" id="rate" step="0.01" required />
+        </label>
+
+        <button type="submit">Calculate EMI</button>
+      </form>
+
+      <div id="emiResult"></div>
+      <canvas id="emiChart" width="400" height="400"></canvas>
+    </section>
+
+    <section class="rbi-section">
+      <h2>RBI Central Bank Rates</h2>
+      <ul id="rbiRates">
+        <li>Loading rates...</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 EMI App | India
+  </footer>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
